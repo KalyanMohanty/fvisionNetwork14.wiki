@@ -1,4 +1,4 @@
-# Welcome to the fvisionNetwork14 wiki!
+# fvisionNetwork14
 
 author: Kalyan Mohanty
 
